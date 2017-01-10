@@ -1,0 +1,3 @@
+# How to make a package
+
+I'll be honest with you, I'm not quite sure...
